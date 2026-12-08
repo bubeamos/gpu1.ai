@@ -1,35 +1,35 @@
 {
- "fetchedAt": "2026-12-08T08:13:08Z",
+ "fetchedAt": "2026-12-08T20:29:25Z",
  "rows": [
   {
    "gpu": "B200",
    "vram": 180,
-   "vastMin": 6.564,
-   "vastMedian": 8.439,
-   "vastSingle": 7.502,
-   "vastOffers": 10,
-   "vastLoc": "California, US",
-   "vastReliable": 6.564,
+   "vastMin": 7.501,
+   "vastMedian": 9.376,
+   "vastSingle": 11.885,
+   "vastOffers": 4,
+   "vastLoc": "Oregon, US",
+   "vastReliable": 7.501,
    "runpod": 5.98
   },
   {
    "gpu": "H200",
    "vram": 141,
    "vastMin": 3.291,
-   "vastMedian": 4.961,
-   "vastSingle": 3.823,
-   "vastOffers": 17,
+   "vastMedian": 4.962,
+   "vastSingle": 4.607,
+   "vastOffers": 12,
    "vastLoc": "Indonesia, ID",
-   "vastReliable": 3.823,
+   "vastReliable": 4.606,
    "runpod": 3.59
   },
   {
    "gpu": "H100 SXM",
    "vram": 80,
-   "vastMin": 1.787,
+   "vastMin": 2.161,
    "vastMedian": 3.401,
    "vastSingle": 2.162,
-   "vastOffers": 15,
+   "vastOffers": 19,
    "vastLoc": "India, IN",
    "vastReliable": 2.162,
    "runpod": 2.69
@@ -37,43 +37,43 @@
   {
    "gpu": "A100 80GB",
    "vram": 80,
-   "vastMin": 0.535,
-   "vastMedian": 1.183,
-   "vastSingle": 0.536,
-   "vastOffers": 28,
+   "vastMin": 0.512,
+   "vastMedian": 1.073,
+   "vastSingle": 0.513,
+   "vastOffers": 22,
    "vastLoc": "United Arab Emirates, AE",
-   "vastReliable": 0.535,
+   "vastReliable": 0.512,
    "runpod": 1.39
   },
   {
    "gpu": "A100 40GB",
    "vram": 40,
-   "vastMin": 0.407,
-   "vastMedian": 0.702,
-   "vastSingle": 0.407,
-   "vastOffers": 18,
-   "vastLoc": "Quebec, CA",
-   "vastReliable": 0.407,
+   "vastMin": 0.41,
+   "vastMedian": 0.603,
+   "vastSingle": 0.41,
+   "vastOffers": 13,
+   "vastLoc": "United States, US",
+   "vastReliable": 0.534,
    "runpod": null
   },
   {
    "gpu": "RTX 5090",
    "vram": 32,
-   "vastMin": 0.401,
+   "vastMin": 0.196,
    "vastMedian": 0.601,
-   "vastSingle": 0.402,
+   "vastSingle": 0.196,
    "vastOffers": 64,
-   "vastLoc": "Slovakia, SK",
-   "vastReliable": 0.427,
+   "vastLoc": "Nevada, US",
+   "vastReliable": 0.196,
    "runpod": 0.69
   },
   {
    "gpu": "L40S",
    "vram": 48,
    "vastMin": 0.467,
-   "vastMedian": 0.715,
+   "vastMedian": 0.734,
    "vastSingle": 0.603,
-   "vastOffers": 26,
+   "vastOffers": 27,
    "vastLoc": "Japan, JP",
    "vastReliable": 0.467,
    "runpod": null
@@ -82,20 +82,20 @@
    "gpu": "RTX A6000",
    "vram": 48,
    "vastMin": 0.336,
-   "vastMedian": 0.464,
+   "vastMedian": 0.482,
    "vastSingle": 0.336,
-   "vastOffers": 15,
+   "vastOffers": 9,
    "vastLoc": "California, US",
-   "vastReliable": 0.402,
-   "runpod": null
+   "vastReliable": 0.404,
+   "runpod": 0.33
   },
   {
    "gpu": "A40",
    "vram": 48,
    "vastMin": 0.482,
-   "vastMedian": 0.549,
+   "vastMedian": 0.788,
    "vastSingle": 0.482,
-   "vastOffers": 8,
+   "vastOffers": 4,
    "vastLoc": "Michigan, US",
    "vastReliable": 0.482,
    "runpod": 0.35
@@ -103,35 +103,35 @@
   {
    "gpu": "RTX 4090",
    "vram": 24,
-   "vastMin": 0.268,
-   "vastMedian": 0.508,
-   "vastSingle": 0.269,
+   "vastMin": 0.077,
+   "vastMedian": 0.468,
+   "vastSingle": 0.077,
    "vastOffers": 64,
-   "vastLoc": "Brazil, BR",
-   "vastReliable": 0.269,
-   "runpod": null
+   "vastLoc": "Texas, US",
+   "vastReliable": 0.296,
+   "runpod": 0.34
   },
   {
    "gpu": "RTX 3090 Ti",
    "vram": 24,
-   "vastMin": 0.204,
-   "vastMedian": 0.249,
-   "vastSingle": 0.204,
-   "vastOffers": 4,
-   "vastLoc": "Vietnam, VN",
-   "vastReliable": 0.204,
+   "vastMin": 0.219,
+   "vastMedian": 0.339,
+   "vastSingle": 0.219,
+   "vastOffers": 3,
+   "vastLoc": "Oman, OM",
+   "vastReliable": 0.219,
    "runpod": null
   },
   {
    "gpu": "RTX 3090",
    "vram": 24,
-   "vastMin": 0.128,
-   "vastMedian": 0.198,
+   "vastMin": 0.1,
+   "vastMedian": 0.197,
    "vastSingle": 0.143,
    "vastOffers": 64,
-   "vastLoc": "Quebec, CA",
-   "vastReliable": 0.128,
-   "runpod": null
+   "vastLoc": "Brazil, BR",
+   "vastReliable": 0.134,
+   "runpod": 0.22
   },
   {
    "gpu": "L4",
@@ -142,22 +142,34 @@
    "vastOffers": 13,
    "vastLoc": "Japan, JP",
    "vastReliable": 0.104,
-   "runpod": null
+   "runpod": 0.44
   }
  ],
  "tops": {
   "H100 SXM": [
    {
-    "ppg": 1.787,
-    "total": 7.149,
+    "ppg": 2.161,
+    "total": 8.642,
     "n": 4,
     "loc": "India, IN",
-    "rel": 0.958,
+    "rel": 0.972,
     "cpu": "AMD EPYC 9654 96-Core Processor",
     "ram": 1160977,
-    "disk": 1274.5,
-    "down": 185.1,
-    "up": 599.1
+    "disk": 1287.5,
+    "down": 170.9,
+    "up": 662.3
+   },
+   {
+    "ppg": 2.161,
+    "total": 4.322,
+    "n": 2,
+    "loc": "India, IN",
+    "rel": 0.972,
+    "cpu": "AMD EPYC 9654 96-Core Processor",
+    "ram": 580488,
+    "disk": 643.8,
+    "down": 170.9,
+    "up": 662.3
    },
    {
     "ppg": 2.162,
@@ -167,21 +179,21 @@
     "rel": 0.99,
     "cpu": "AMD EPYC 9654 96-Core Processor",
     "ram": 290245,
-    "disk": 183.9,
-    "down": 201.1,
-    "up": 737.4
+    "disk": 179.5,
+    "down": 189.6,
+    "up": 584.7
    },
    {
-    "ppg": 2.402,
-    "total": 2.402,
+    "ppg": 2.751,
+    "total": 2.751,
     "n": 1,
-    "loc": "Latvia, LV",
-    "rel": 0.997,
-    "cpu": "AMD EPYC 9454 48-Core Processor",
-    "ram": 125718,
-    "disk": 522.0,
-    "down": 452.9,
-    "up": 387.9
+    "loc": "Australia, AU",
+    "rel": 0.998,
+    "cpu": "ore Processor (Broadwell, no TSX)",
+    "ram": 96689,
+    "disk": 455.8,
+    "down": 360.8,
+    "up": 406.1
    },
    {
     "ppg": 3.334,
@@ -193,7 +205,7 @@
     "ram": 2063887,
     "disk": 563.0,
     "down": 92.3,
-    "up": 2524.5
+    "up": 2321.3
    },
    {
     "ppg": 3.334,
@@ -205,7 +217,7 @@
     "ram": 1031943,
     "disk": 281.5,
     "down": 92.3,
-    "up": 2524.5
+    "up": 2321.3
    },
    {
     "ppg": 3.334,
@@ -217,7 +229,7 @@
     "ram": 515971,
     "disk": 140.8,
     "down": 92.3,
-    "up": 2524.5
+    "up": 2321.3
    },
    {
     "ppg": 3.335,
@@ -229,57 +241,57 @@
     "ram": 257985,
     "disk": 70.4,
     "down": 92.3,
-    "up": 2524.5
-   },
-   {
-    "ppg": 3.401,
-    "total": 27.205,
-    "n": 8,
-    "loc": "Taiwan, TW",
-    "rel": 0.896,
-    "cpu": "Xeon\u00ae Platinum 8462Y+",
-    "ram": 1547688,
-    "disk": 1170.0,
-    "down": 936.4,
-    "up": 763.3
+    "up": 2321.3
    }
   ],
   "A100 80GB": [
    {
-    "ppg": 0.535,
-    "total": 2.139,
+    "ppg": 0.512,
+    "total": 2.046,
     "n": 4,
     "loc": "United Arab Emirates, AE",
-    "rel": 0.999,
+    "rel": 0.998,
     "cpu": "Xeon\u00ae Gold 6336Y ",
     "ram": 515621,
-    "disk": 568.7,
-    "down": 96.8,
-    "up": 97.3
+    "disk": 459.0,
+    "down": 96.4,
+    "up": 96.9
    },
    {
-    "ppg": 0.535,
-    "total": 1.07,
+    "ppg": 0.512,
+    "total": 1.024,
     "n": 2,
     "loc": "United Arab Emirates, AE",
-    "rel": 0.999,
+    "rel": 0.998,
     "cpu": "Xeon\u00ae Gold 6336Y ",
     "ram": 257810,
-    "disk": 284.4,
-    "down": 96.8,
-    "up": 97.3
+    "disk": 229.5,
+    "down": 96.4,
+    "up": 96.9
    },
    {
-    "ppg": 0.536,
-    "total": 0.536,
+    "ppg": 0.513,
+    "total": 0.513,
     "n": 1,
     "loc": "United Arab Emirates, AE",
-    "rel": 0.999,
+    "rel": 0.998,
     "cpu": "Xeon\u00ae Gold 6336Y ",
     "ram": 128905,
-    "disk": 142.2,
-    "down": 96.8,
-    "up": 97.3
+    "disk": 114.8,
+    "down": 96.4,
+    "up": 96.9
+   },
+   {
+    "ppg": 0.869,
+    "total": 0.869,
+    "n": 1,
+    "loc": "Sweden, SE",
+    "rel": 0.998,
+    "cpu": "AMD EPYC 7532 32-Core Processor",
+    "ram": 128990,
+    "disk": 1231.2,
+    "down": 7247.1,
+    "up": 5224.9
    },
    {
     "ppg": 0.935,
@@ -289,83 +301,59 @@
     "rel": 0.999,
     "cpu": "AMD EPYC 7742 64-Core Processor",
     "ram": 516002,
-    "disk": 46.8,
+    "disk": 46.6,
+    "down": 398.8,
+    "up": 275.3
+   },
+   {
+    "ppg": 0.936,
+    "total": 1.873,
+    "n": 2,
+    "loc": "United Arab Emirates, AE",
+    "rel": 0.999,
+    "cpu": "Xeon\u00ae Gold 6336Y ",
+    "ram": 257810,
+    "disk": 263.5,
+    "down": 96.9,
+    "up": 97.3
+   },
+   {
+    "ppg": 0.937,
+    "total": 0.937,
+    "n": 1,
+    "loc": "Germany, DE",
+    "rel": 0.999,
+    "cpu": "AMD EPYC 7742 64-Core Processor",
+    "ram": 258001,
+    "disk": 23.3,
     "down": 398.8,
     "up": 275.3
    },
    {
     "ppg": 0.937,
-    "total": 1.874,
-    "n": 2,
-    "loc": "United Arab Emirates, AE",
-    "rel": 0.998,
-    "cpu": "Xeon\u00ae Gold 6336Y ",
-    "ram": 257810,
-    "disk": 231.0,
-    "down": 96.0,
-    "up": 96.7
-   },
-   {
-    "ppg": 0.938,
-    "total": 0.938,
+    "total": 0.937,
     "n": 1,
     "loc": "United Arab Emirates, AE",
-    "rel": 0.998,
+    "rel": 0.999,
     "cpu": "Xeon\u00ae Gold 6336Y ",
     "ram": 128905,
-    "disk": 115.5,
-    "down": 96.0,
-    "up": 96.7
-   },
-   {
-    "ppg": 0.959,
-    "total": 0.959,
-    "n": 1,
-    "loc": "Oregon, US",
-    "rel": 0.989,
-    "cpu": "AMD EPYC 7V12 64-Core Processor",
-    "ram": 128979,
-    "disk": 584.0,
-    "down": 8951.1,
-    "up": 7314.1
-   },
-   {
-    "ppg": 0.977,
-    "total": 1.953,
-    "n": 2,
-    "loc": "Austria, AT",
-    "rel": 0.989,
-    "cpu": "AMD EPYC 7763 64-Core Processor",
-    "ram": 257972,
-    "disk": 249.9,
-    "down": 899.0,
-    "up": 808.1
+    "disk": 131.8,
+    "down": 96.9,
+    "up": 97.3
    }
   ],
   "RTX 5090": [
    {
-    "ppg": 0.401,
-    "total": 0.802,
-    "n": 2,
-    "loc": "Slovakia, SK",
-    "rel": 0.964,
-    "cpu": "AMD Ryzen Threadripper PRO 9955WX 16-Cores",
-    "ram": 15718,
-    "disk": 2217.5,
-    "down": 767.6,
-    "up": 265.3
-   },
-   {
-    "ppg": 0.402,
-    "total": 0.402,
+    "ppg": 0.196,
+    "total": 0.196,
     "n": 1,
-    "loc": "Slovakia, SK",
-    "rel": 0.964,
-    "cpu": "AMD Ryzen Threadripper PRO 9955WX 16-Cores",
-    "ram": 7859,
-    "disk": 1108.8,
-    "down": 767.6,
-    "up": 265.3
+    "loc": "Nevada, US",
+    "rel": 0.995,
+    "cpu": "Xeon\u00ae w7-3455",
+    "ram": 32112,
+    "disk": 670.5,
+    "down": 804.1,
+    "up": 794.1
    },
    {
     "ppg": 0.427,
@@ -375,9 +363,9 @@
     "rel": 0.982,
     "cpu": "AMD Ryzen Threadripper PRO 9975WX 32-Cores",
     "ram": 63629,
-    "disk": 3912.0,
-    "down": 830.7,
-    "up": 255.7
+    "disk": 3810.0,
+    "down": 842.6,
+    "up": 259.2
    },
    {
     "ppg": 0.428,
@@ -387,21 +375,9 @@
     "rel": 0.982,
     "cpu": "AMD Ryzen Threadripper PRO 9975WX 32-Cores",
     "ram": 31814,
-    "disk": 1956.0,
-    "down": 830.7,
-    "up": 255.7
-   },
-   {
-    "ppg": 0.429,
-    "total": 0.429,
-    "n": 1,
-    "loc": "Slovakia, SK",
-    "rel": 0.992,
-    "cpu": "AMD Ryzen Threadripper PRO 9955WX 16-Cores",
-    "ram": 15911,
-    "disk": 761.8,
-    "down": 869.7,
-    "up": 265.8
+    "disk": 1905.0,
+    "down": 842.6,
+    "up": 259.2
    },
    {
     "ppg": 0.429,
@@ -411,33 +387,57 @@
     "rel": 0.982,
     "cpu": "AMD Ryzen Threadripper PRO 9975WX 32-Cores",
     "ram": 15907,
-    "disk": 978.0,
-    "down": 830.7,
-    "up": 255.7
-   },
-   {
-    "ppg": 0.458,
-    "total": 0.916,
-    "n": 2,
-    "loc": "Nevada, US",
-    "rel": 0.995,
-    "cpu": "AMD EPYC 7K62 48-Core Processor",
-    "ram": 112656,
-    "disk": 1526.5,
-    "down": 804.1,
-    "up": 794.1
+    "disk": 952.5,
+    "down": 842.6,
+    "up": 259.2
    },
    {
     "ppg": 0.463,
     "total": 0.463,
     "n": 1,
-    "loc": "Nevada, US",
-    "rel": 0.995,
+    "loc": "Beijing, CN",
+    "rel": 0.987,
     "cpu": "AMD EPYC 7K62 48-Core Processor",
-    "ram": 56328,
-    "disk": 763.2,
+    "ram": 64392,
+    "disk": 620.2,
     "down": 804.1,
     "up": 794.1
+   },
+   {
+    "ppg": 0.468,
+    "total": 0.468,
+    "n": 1,
+    "loc": "California, US",
+    "rel": 0.987,
+    "cpu": "XEON\u00ae PLATINUM 8563C",
+    "ram": 64445,
+    "disk": 250.5,
+    "down": 1684.3,
+    "up": 841.8
+   },
+   {
+    "ppg": 0.468,
+    "total": 0.468,
+    "n": 1,
+    "loc": "China, CN",
+    "rel": 0.971,
+    "cpu": "AMD EPYC 7B12 64-Core Processor",
+    "ram": 64391,
+    "disk": 301.5,
+    "down": 1689.5,
+    "up": 844.6
+   },
+   {
+    "ppg": 0.468,
+    "total": 0.468,
+    "n": 1,
+    "loc": "California, US",
+    "rel": 0.989,
+    "cpu": "AMD EPYC 7B12 64-Core Processor",
+    "ram": 60438,
+    "disk": 51.5,
+    "down": 1709.3,
+    "up": 854.7
    }
   ],
   "L40S": [
@@ -446,24 +446,24 @@
     "total": 3.735,
     "n": 8,
     "loc": "Japan, JP",
-    "rel": 0.996,
+    "rel": 0.998,
     "cpu": "Xeon\u00ae Gold 6430",
     "ram": 515557,
-    "disk": 3036.0,
-    "down": 677.9,
-    "up": 815.2
+    "disk": 1970.0,
+    "down": 747.3,
+    "up": 767.2
    },
    {
     "ppg": 0.467,
     "total": 3.735,
     "n": 8,
     "loc": "Japan, JP",
-    "rel": 0.998,
+    "rel": 0.997,
     "cpu": "Xeon\u00ae Gold 6430",
     "ram": 515557,
-    "disk": 1988.0,
-    "down": 747.3,
-    "up": 767.2
+    "disk": 2712.0,
+    "down": 666.1,
+    "up": 728.0
    },
    {
     "ppg": 0.467,
@@ -476,18 +476,6 @@
     "disk": 8046.0,
     "down": 417.5,
     "up": 467.2
-   },
-   {
-    "ppg": 0.467,
-    "total": 1.868,
-    "n": 4,
-    "loc": "Japan, JP",
-    "rel": 0.998,
-    "cpu": "Xeon\u00ae Gold 6430",
-    "ram": 515557,
-    "disk": 3091.0,
-    "down": 638.8,
-    "up": 768.4
    },
    {
     "ppg": 0.467,
@@ -509,9 +497,21 @@
     "rel": 0.998,
     "cpu": "Xeon\u00ae Gold 6430",
     "ram": 257778,
-    "disk": 994.0,
+    "disk": 985.0,
     "down": 747.3,
     "up": 767.2
+   },
+   {
+    "ppg": 0.467,
+    "total": 1.868,
+    "n": 4,
+    "loc": "Japan, JP",
+    "rel": 0.998,
+    "cpu": "Xeon\u00ae Gold 6430",
+    "ram": 515557,
+    "disk": 3091.0,
+    "down": 684.9,
+    "up": 780.0
    },
    {
     "ppg": 0.467,
@@ -526,114 +526,114 @@
     "up": 467.2
    },
    {
-    "ppg": 0.601,
-    "total": 1.203,
-    "n": 2,
+    "ppg": 0.603,
+    "total": 0.603,
+    "n": 1,
     "loc": "Spain, ES",
     "rel": 0.981,
     "cpu": "Xeon\u00ae Gold 6438Y+",
-    "ram": 96570,
-    "disk": 101.0,
-    "down": 645.0,
-    "up": 618.5
+    "ram": 48285,
+    "disk": 52.0,
+    "down": 645.7,
+    "up": 618.7
    }
   ],
   "RTX 4090": [
    {
-    "ppg": 0.268,
-    "total": 0.536,
+    "ppg": 0.077,
+    "total": 0.077,
+    "n": 1,
+    "loc": "Texas, US",
+    "rel": 0.964,
+    "cpu": null,
+    "ram": 7629,
+    "disk": 1440.9,
+    "down": 638.7,
+    "up": 15.6
+   },
+   {
+    "ppg": 0.241,
+    "total": 0.963,
+    "n": 4,
+    "loc": "Norway, NO",
+    "rel": 0.896,
+    "cpu": "AMD EPYC 7402 24-Core Processor",
+    "ram": 102926,
+    "disk": 1077.6,
+    "down": 855.4,
+    "up": 878.0
+   },
+   {
+    "ppg": 0.241,
+    "total": 0.483,
+    "n": 2,
+    "loc": "Norway, NO",
+    "rel": 0.896,
+    "cpu": "AMD EPYC 7402 24-Core Processor",
+    "ram": 51463,
+    "disk": 538.8,
+    "down": 855.4,
+    "up": 878.0
+   },
+   {
+    "ppg": 0.243,
+    "total": 0.243,
+    "n": 1,
+    "loc": "Norway, NO",
+    "rel": 0.896,
+    "cpu": "AMD EPYC 7402 24-Core Processor",
+    "ram": 25731,
+    "disk": 269.4,
+    "down": 855.4,
+    "up": 878.0
+   },
+   {
+    "ppg": 0.296,
+    "total": 0.591,
     "n": 2,
     "loc": "Brazil, BR",
-    "rel": 0.969,
-    "cpu": "AMD Ryzen 7 5700X 8-Core Processor",
-    "ram": 64215,
-    "disk": 560.0,
-    "down": 854.2,
-    "up": 593.6
+    "rel": 0.982,
+    "cpu": "Xeon\u00ae E5-2695 v4 ",
+    "ram": 128644,
+    "disk": 649.0,
+    "down": 921.3,
+    "up": 486.2
    },
    {
-    "ppg": 0.269,
-    "total": 0.269,
+    "ppg": 0.301,
+    "total": 0.301,
     "n": 1,
-    "loc": "France, FR",
-    "rel": 0.993,
-    "cpu": "11th Gen Core\u2122 i7-11700K ",
-    "ram": 31861,
-    "disk": 679.0,
-    "down": 867.0,
-    "up": 871.3
+    "loc": "Virginia, US",
+    "rel": 0.991,
+    "cpu": "AMD Ryzen 5 7600 6-Core Processor",
+    "ram": 63407,
+    "disk": 495.0,
+    "down": 619.1,
+    "up": 929.7
    },
    {
-    "ppg": 0.361,
-    "total": 1.442,
-    "n": 4,
-    "loc": "Germany, DE",
-    "rel": 0.998,
-    "cpu": "AMD Ryzen Threadripper PRO 3955WX 16-Cores",
-    "ram": 206038,
-    "disk": 2007.2,
-    "down": 547.2,
-    "up": 310.3
-   },
-   {
-    "ppg": 0.4,
-    "total": 0.4,
-    "n": 1,
-    "loc": "Michigan, US",
-    "rel": 0.962,
-    "cpu": "AMD Ryzen Threadripper 2920X 12-Core Processor",
-    "ram": 64176,
-    "disk": 513.3,
-    "down": 457.7,
-    "up": 40.7
-   },
-   {
-    "ppg": 0.401,
-    "total": 0.802,
+    "ppg": 0.335,
+    "total": 0.67,
     "n": 2,
-    "loc": "Bulgaria, BG",
-    "rel": 0.992,
-    "cpu": "AMD EPYC 7543 32-Core Processor",
-    "ram": 114620,
-    "disk": 435.0,
-    "down": 909.0,
-    "up": 925.0
-   },
-   {
-    "ppg": 0.402,
-    "total": 1.607,
-    "n": 4,
-    "loc": "Japan, JP",
-    "rel": 0.983,
-    "cpu": "AMD EPYC 7402 24-Core Processor",
-    "ram": 257596,
-    "disk": 1164.0,
-    "down": 790.3,
-    "up": 750.9
-   },
-   {
-    "ppg": 0.402,
-    "total": 0.402,
-    "n": 1,
-    "loc": "Wisconsin, US",
-    "rel": 0.997,
-    "cpu": "AMD Ryzen 5 3600 6-Core Processor",
-    "ram": 64214,
-    "disk": 711.0,
-    "down": 915.7,
-    "up": 37.9
-   },
-   {
-    "ppg": 0.406,
-    "total": 0.406,
-    "n": 1,
-    "loc": "Estonia, EE",
+    "loc": "Poland, PL",
     "rel": 0.995,
-    "cpu": "AMD EPYC 7B13 64-Core Processor",
-    "ram": 103120,
-    "disk": 560.0,
-    "down": 3379.1,
-    "up": 3526.6
+    "cpu": "AMD EPYC 7K62 48-Core Processor",
+    "ram": 64324,
+    "disk": 522.9,
+    "down": 1421.1,
+    "up": 954.4
+   },
+   {
+    "ppg": 0.336,
+    "total": 0.336,
+    "n": 1,
+    "loc": "Poland, PL",
+    "rel": 0.995,
+    "cpu": "AMD EPYC 7K62 48-Core Processor",
+    "ram": 32162,
+    "disk": 261.4,
+    "down": 1421.1,
+    "up": 954.4
    }
   ]
  }
